@@ -1,0 +1,8 @@
+{
+  "content_version": "2026.12.1",
+  "schema_version": 1,
+  "min_app_version": "0.1",
+  "file": "questions.json",
+  "sha256": "cbb2527fb9ef849195f255008581bc2aa012c2d4e61f7ee27a9d08eb3b052c7f",
+  "question_count": 365
+}
