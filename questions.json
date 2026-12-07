@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "content_version": "2026.12.2",
+  "content_version": "2026.12.3",
   "language": "en",
   "ocb_version": "2020 ed., PDF 2024-11",
   "questions": [
     {
       "id": "PEO-001",
       "topic": "people",
-      "question": "[UPDATE TEST] Who were the first people to live in Australia?",
+      "question": "Who were the first people to live in Australia?",
       "options": [
         "Aboriginal and Torres Strait Islander peoples",
         "Convicts and free settlers from Great Britain",
